@@ -1,0 +1,126 @@
+// -------------------------
+// RESET E CONFIGURAÇÕES
+// -------------------------
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+// -------------------------
+// CONTAINER PRINCIPAL
+// -------------------------
+.container{
+    display: flex;
+    justify-content: center;
+    //border: solid;
+    height: 100vh;
+    align-items: center;
+}
+
+img{
+    width: 40vw;
+    height: 70vh;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.formulario{
+    background-color: white;
+   // border: solid;
+    width: 40vw;
+    height: 70vh;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.formulario {
+    padding: 3rem;
+
+    h1 {
+        color: #0052cc;
+        margin-bottom: 0.5rem;
+    }
+
+    p {
+        margin-bottom: 2rem;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+
+        label {
+            margin-bottom: 0.3rem;
+        }
+
+        input {
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 1.2rem;
+        }
+
+        button {
+            background-color: #0052cc;
+            color: white;
+            border: none;
+            padding: 0.9rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .cadastro {
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+
+            a {
+                color: #0052cc;
+                text-decoration: none;
+                font-weight: 600;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
+// -------------------------
+// RESPONSIVIDADE
+// -------------------------
+
+// Esse código faz o site se adaptar para telas menores (como celulares).
+// Quando a tela tiver até 700px de largura:
+// Celular (abaixo de 700px)
+@media (max-width: 700px) {
+  
+    .imagem {
+        display: none; // esconde a imagem
+    }
+
+        // - O formulário fica mais centralizado e com espaçamento ajustado;
+        // - Os textos (h1 e p) ficam alinhados ao centro.
+    .formulario {
+        padding: 2rem;
+        width: 80vw;
+        border-bottom-left-radius: 20px;
+        border-top-left-radius: 20px;
+
+        h1{
+            text-align: center;
+        }
+
+        p{
+            text-align: center;
+        }
+    }
+}

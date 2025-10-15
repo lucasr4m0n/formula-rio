@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+img {
+  width: 40vw;
+  height: 70vh;
+  border-bottom-left-radius: 20px;
+  border-top-left-radius: 20px;
+}
+
+.formulario {
+  background-color: white;
+  width: 40vw;
+  height: 70vh;
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.formulario {
+  padding: 3rem;
+}
+.formulario h1 {
+  color: #0052cc;
+  margin-bottom: 0.5rem;
+}
+.formulario p {
+  margin-bottom: 2rem;
+}
+.formulario form {
+  display: flex;
+  flex-direction: column;
+}
+.formulario form label {
+  margin-bottom: 0.3rem;
+}
+.formulario form input {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 1.2rem;
+}
+.formulario form button {
+  background-color: #0052cc;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.formulario form .cadastro {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.formulario form .cadastro a {
+  color: #0052cc;
+  text-decoration: none;
+  font-weight: 600;
+}
+.formulario form .cadastro a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .imagem {
+    display: none;
+  }
+  .formulario {
+    padding: 2rem;
+    width: 80vw;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+  }
+  .formulario h1 {
+    text-align: center;
+  }
+  .formulario p {
+    text-align: center;
+  }
+}/*# sourceMappingURL=style.css.map */
